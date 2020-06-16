@@ -1,5 +1,4 @@
-- かすたむ
-  - さいどば〜
+- [コンセプト](https://github.com/n-inja/tabnoki/wiki/%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88)
 - KPT
   - [1](https://github.com/n-inja/tabnoki/wiki/KPT#%E7%AC%AC1%E5%9B%9E%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%83%AC%E3%83%88%E3%83%AD%E3%82%B9%E3%83%9A%E3%82%AF%E3%83%86%E3%82%A3%E3%83%96kpt)
   - [2](https://github.com/n-inja/tabnoki/wiki/KPT#%E7%AC%AC2%E5%9B%9E%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%83%AC%E3%83%88%E3%83%AD%E3%82%B9%E3%83%9A%E3%82%AF%E3%83%86%E3%82%A3%E3%83%9620200609)
