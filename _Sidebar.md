@@ -11,3 +11,4 @@
   - [7](https://github.com/n-inja/tabnoki/wiki/KPT#%E7%AC%AC7%E5%9B%9E%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%83%AC%E3%83%88%E3%83%AD%E3%82%B9%E3%83%9A%E3%82%AF%E3%83%86%E3%82%A3%E3%83%9620200714)
   - [8](https://github.com/n-inja/tabnoki/wiki/KPT#%E7%AC%AC8%E5%9B%9E%E3%82%B9%E3%83%97%E3%83%AA%E3%83%B3%E3%83%88%E3%83%AC%E3%83%88%E3%83%AD%E3%82%B9%E3%83%9A%E3%82%AF%E3%83%86%E3%82%A3%E3%83%9620200721)
 - [PBL](https://hackmd.io/UEA5ZbLzRROPUVEuUJlpOg)
+- [発表スライド](https://docs.google.com/presentation/d/1bJRTJ5rNVxFv2nVrCwuLuQV3I_wHKz0wRON8GPbLHvs/edit#slide=id.g8d0d972d3a_18_0)
